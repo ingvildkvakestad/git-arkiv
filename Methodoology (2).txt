@@ -1,0 +1,5 @@
+This dataset was generated using an AI language model for educational
+purposes.
+Variables and value ranges were defined by the dataset creator.
+No real-world data was used.
+The data was manually reviewed for internal consistency only.
